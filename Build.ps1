@@ -24,6 +24,7 @@ try {
     if ($LASTEXITCODE) { throw 'Icon generation failed' }
     & $csc @common @refs /target:winexe /win32icon:Chinese.ico /out:HanLayer.exe ..\src\Labels.cs ..\src\Render.cs ..\src\Launcher.cs ..\src\Program.cs
     if ($LASTEXITCODE) { throw 'App compilation failed' }
+    Copy-Item -LiteralPath '..\LICENSE','..\NOTICE.md' -Destination $bin -ErrorAction Stop
     if ($Test) {
         & $csc @common @refs /out:HomeTest.exe ..\src\Labels.cs ..\src\Render.cs ..\tests\HomeTest.cs
         if ($LASTEXITCODE) { throw 'Layout test compilation failed' }

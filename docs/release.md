@@ -1,4 +1,8 @@
-# 发布复核 · v1.0.0
+# 发布复核 · v1.0.1
+
+社区许可 1.0 / Community License 1.0 · 托盘「关于与许可」和 --about 显示原作者信息。旧版许可见 NOTICE.md。
+
+Use the tray’s About & licenses item or --about for attribution. See NOTICE.md for the prior terms.
 
 | 项目 | 内容 |
 | --- | --- |

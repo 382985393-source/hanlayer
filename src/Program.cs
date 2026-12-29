@@ -7,7 +7,7 @@ using System.Threading;
 using System.Windows.Forms;
 [assembly:AssemblyTitle("HanLayer · 汉幕 · 本地中文标签")]
 [assembly:AssemblyDescription("本机只读中文标签，适用 GitHub Copilot 1.8.0")]
-[assembly:AssemblyVersion("1.0.0.0")]
+[assembly:AssemblyVersion("1.0.1.0")]
 
 namespace HanLayer {
     internal static class Program {
@@ -31,7 +31,15 @@ namespace HanLayer {
                 default:return "无法核对客户端。请用同一普通用户运行两个程序后再试。";
             }
         }
+        internal static void ShowLicense() {
+            MessageBox.Show("汉幕 / HanLayer 1.0.1\n© 2026 HanLayer contributors\n\n社区许可 1.0 / Community License 1.0\n"+
+                "个人及企业内部自用免费。收费转售或提供付费服务须另行授权。\n"+
+                "Free for personal and internal business use. Paid resale and paid hosting require a separate license.\n\n"+
+                "许可与署名 / Terms and attribution   LICENSE · NOTICE.md",
+                "关于与许可 / About & licenses", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        }
         [STAThread] static int Main(string[] args) {
+            if(args.Length==1 && args[0]=="--about"){ShowLicense();return 0;}
             bool quiet=args.Length==1 && args[0]=="--attach";
             bool check=args.Length==1 && args[0]=="--check";
             bool off=args.Length==1 && args[0]=="--english";
@@ -94,6 +102,7 @@ namespace HanLayer {
             toggle.Click+=delegate {SetPaused(!paused);};
             menu.Items.Add("显示 Copilot 窗口",null,delegate {Program.OpenFromTray(app);});
             menu.Items.Add(toggle);
+            menu.Items.Add("关于与许可 / About & licenses",null,delegate {Program.ShowLicense();});
             menu.Items.Add("退出并恢复英文",null,delegate {ExitThread();});
             icon.Icon=Icon.ExtractAssociatedIcon(Application.ExecutablePath);
             icon.ContextMenuStrip=menu;

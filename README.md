@@ -14,13 +14,21 @@ An independent, offline Simplified Chinese UI overlay for the GitHub Copilot app
 
 **先看兼容性。** 当前支持 Windows 11 x64、.NET Framework 4.8 或更高的 4.x 版本，以及客户端 **1.8.0 的一个已核验构建**。同版本的其他构建也可能无法匹配。无需修改客户端或降级。此项目由社区独立开发，与 GitHub 和 Microsoft 无隶属或背书关系。原客户端需自行从官方渠道安装。
 
+## 许可与署名
+
+**v1.0.1 · 源码可见**　[社区许可 1.0](LICENSE) · [版权与历史 MIT 声明](NOTICE.md)
+
+个人使用、学习、修改、企业内部自用和免费分享均免费。收费转售、换皮销售、随收费产品打包或提供付费 SaaS 须事先取得书面商业授权。官方增值服务可单独收费。请在本仓库 Issues 索取私下联系方式，勿公开敏感信息。
+
+请在托盘菜单的「关于与许可」或 --about查看署名。修改版须保留原项目名、可见版权署名、许可及声明，说明修改并标注非官方，不得冒用名称或 Logo。既有 MIT 授权与第三方条款不变。
+
 ## 第一次使用
 
-1. 在本仓库 **Releases** 中下载 `HanLayer-1.0.0-windows-x64.zip`，解压到自己的本地目录。需要源码请选 Source code。
+1. 在本仓库 **Releases** 中下载 `HanLayer-1.0.1-windows-x64.zip`，解压到自己的本地目录。需要源码请选 Source code。
 2. 启动一个受支持的 GitHub Copilot 桌面客户端，再双击 `HanLayer.exe`。用普通用户权限运行。
 3. 托盘出现「中」图标。右键可暂停中文、重新显示中文或退出。退出助手后，客户端继续运行。
 
-便携版未做数字签名。先用 `Get-FileHash .\HanLayer-1.0.0-windows-x64.zip` 核对发布页上的 SHA-256。若环境不允许未签名程序，请遵循系统或组织安全策略。
+便携版未做数字签名。先用 `Get-FileHash .\HanLayer-1.0.1-windows-x64.zip` 核对发布页上的 SHA-256。若环境不允许未签名程序，请遵循系统或组织安全策略。
 
 ## 实际能翻译什么
 
@@ -66,4 +74,4 @@ $p.ExitCode
 
 如果汉幕帮你更快看懂菜单，欢迎点 **Star**。欢迎提交经过测试的[适配建议](docs/compatibility.md)与[词条修正](docs/lexicon.md)。
 
-[MIT 许可证](LICENSE)适用于本项目原创部分。产品名称仅用于标识兼容对象，相关商标属于各自权利人。
+[社区许可 1.0](LICENSE)适用于本项目原创部分。产品名称仅用于标识兼容对象，相关商标属于各自权利人。

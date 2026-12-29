@@ -4,6 +4,14 @@
 
 HanLayer displays Simplified Chinese labels over matching menus in the GitHub Copilot app on Windows. It uses Windows UI Automation, a local dictionary and a click-through overlay. You can pause it from the system tray without restarting the client.
 
+## License and attribution
+
+**v1.0.1 · Source available** · [Community License 1.0](LICENSE) · [Attribution and prior MIT notice](NOTICE.md)
+
+Personal use, learning, modification, internal business use and free sharing are free of charge. Paid resale, rebranding for sale, bundling with a paid product and paid SaaS require a separate written commercial license. Optional official services may cost extra. Use this repository’s Issues to request a private contact channel. Do not post sensitive information.
+
+See About & licenses in the tray menu or --about for attribution. Modified versions must retain the original name, visible copyright credit, license and notices, describe changes and be labeled unofficial. Do not impersonate the project or misuse its name or logo. Prior MIT grants and third-party terms remain unchanged.
+
 ## Before you start
 
 - Windows 11 x64, .NET Framework 4.8 or a later 4.x runtime, and Microsoft YaHei UI.
@@ -12,7 +20,7 @@ HanLayer displays Simplified Chinese labels over matching menus in the GitHub Co
 
 ## Run the portable version
 
-1. Download `HanLayer-1.0.0-windows-x64.zip` from **Releases**. The executable is unsigned. Check the ZIP with `Get-FileHash .\HanLayer-1.0.0-windows-x64.zip` and compare its SHA-256 with the published value. Follow your system's software policy.
+1. Download `HanLayer-1.0.1-windows-x64.zip` from **Releases**. The executable is unsigned. Check the ZIP with `Get-FileHash .\HanLayer-1.0.1-windows-x64.zip` and compare its SHA-256 with the published value. Follow your system's software policy.
 2. Extract the ZIP, start one supported client and run `HanLayer.exe` as the same standard user.
 3. Right-click the **中** tray icon. **暂停中文** pauses the overlay, **显示中文** resumes it and **退出并恢复英文** closes HanLayer. The original client keeps running.
 
@@ -48,4 +56,4 @@ Use `--attach` to start quietly or `--english` to close this overlay in the curr
 
 Report issues using synthetic examples, the version, display scale and theme. Keep real conversations, private paths and screenshots out of public reports. See [Security](SECURITY.md) and the [translation guide](docs/lexicon.md).
 
-[MIT](LICENSE) covers the original HanLayer code and translations. Product names identify compatibility. Trademarks belong to their respective owners.
+[Community License 1.0](LICENSE) covers the original HanLayer code and translations. Product names identify compatibility. Trademarks belong to their respective owners.

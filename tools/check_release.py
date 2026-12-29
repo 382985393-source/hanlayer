@@ -5,12 +5,12 @@ from pathlib import Path
 import re
 import zipfile
 
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 PROJECT = "hanlayer"
 ROOT = Path(__file__).resolve().parents[1]
 FILES = (
     ".gitattributes", ".github/PULL_REQUEST_TEMPLATE.md", ".gitignore",
-    "AGENTS.md", "Build.ps1", "CHANGELOG.md", "LICENSE", "README.md", "README.en.md",
+    "AGENTS.md", "Build.ps1", "CHANGELOG.md", "LICENSE", "NOTICE.md", "README.md", "README.en.md",
     "docs/compatibility.md", "docs/lexicon.md",
     "SECURITY.md", "docs/release.md", "src/Icon.cs", "src/Labels.cs",
     "src/Launcher.cs", "src/Program.cs", "src/Render.cs", "src/zh.txt",
