@@ -1,0 +1,396 @@
+# HanLayer zh-CN
+# layout | exact control name | display label
+option|14 days|14天
+option|30 days|30天
+option|7 days|7天
+option|90 days|90天
+nav|About|关于
+nav|Accessibility|辅助功能
+nav|Account|账户
+nav|Accounts|账户
+option|Active|活跃
+nav|Active sessions|活跃会话
+section|Activity|动态
+action|Add|添加
+action|Add a folder|添加文件夹
+action|Add a repository|添加仓库
+action|Add context|添加上下文
+action|Add files|添加文件
+action|Add files…|添加文件…
+action|Add folder|添加文件夹
+action|Add project|添加项目
+action|Add repository|添加仓库
+action|Add to panel|添加到面板
+action|Add to project|添加到项目
+nav|Advanced|高级
+option|Agent|智能体
+head|Agent assessment|智能体评估
+nav|Agents|智能体
+option|All|全部
+nav|All sessions|全部会话
+option|Always|总是
+head|App instructions|应用指令
+section|App settings|应用设置
+section|App version|应用版本
+nav|Appearance|外观
+action|Apply|应用
+nav|Archived|已归档
+nav|Archived sessions|已归档会话
+option|Ask|提问
+action|Attach files|附加文件
+section|Attachments|附件
+option|Auto|自动
+option|Automatic|自动
+nav|Automations|自动化
+nav|Available|可用
+action|Back|返回
+option|Balanced|均衡
+nav|Billing|账单
+option|Branch|分支
+section|Branches|分支
+action|Browse|浏览
+action|Browse GitHub…|浏览GitHub…
+action|Browse folders…|浏览文件夹…
+section|Browser|浏览器
+action|Browse…|浏览…
+action|Cancel|取消
+section|Canvas|画布
+nav|Canvases|画布
+section|Changes|更改
+head|Chat|对话
+action|Check for updates|检查更新
+section|Checks|检查
+title|Choose a folder or repository|选择文件夹或仓库
+head|Choose a folder…|选择文件夹…
+action|Choose a model|选择模型
+action|Choose a repository|选择仓库
+action|Choose folder|选择文件夹
+action|Choose model|选择模型
+action|Choose repository|选择仓库
+head|Clone location|克隆目录
+action|Clone repository|克隆仓库
+action|Close|关闭
+section|Close behavior|关闭方式
+option|Closed|已关闭
+option|Cloud|云端
+option|Code|代码
+action|Collapse|折叠
+section|Color mode|配色模式
+section|Color theme|颜色主题
+option|Comfortable|宽松
+section|Comments|评论
+head|Commit attribution|提交署名
+section|Commits|提交记录
+option|Compact|紧凑
+option|Completed|已完成
+nav|Computer Use|电脑操作
+nav|Computer Use Preview|电脑操作预览
+option|Concise|精简
+action|Configure|配置
+section|Configure sessions|配置会话
+section|Connected accounts|已关联账户
+nav|Connectors|连接器
+section|Context|上下文
+action|Continue|继续
+section|Conversation|讨论
+action|Copy|复制
+action|Copy code|复制代码
+action|Copy link|复制链接
+action|Copy path|复制路径
+action|Create|创建
+action|Create a canvas|新建画布
+action|Create a project|创建项目
+action|Create project|创建项目
+option|Current branch|当前分支
+option|Current checkout|当前检出
+nav|Custom agents|自定义智能体
+section|Custom instructions|自定义指令
+nav|Customize|自定义
+option|Dark|深色
+section|Dark theme|深色主题
+option|Default|默认
+option|Default branch|默认分支
+head|Default branch prefix|默认分支前缀
+section|Default editor|默认编辑器
+head|Default model for new sessions|新会话默认模型
+section|Default shell|默认命令行
+section|Default terminal|默认终端
+chip|Default, model and reasoning, Ctrl + Shift + E|默认
+section|Description|描述
+section|Desktop notifications|桌面通知
+option|Detailed|详细
+section|Details|详情
+section|Diff|差异
+option|Disabled|已停用
+nav|Discover|发现
+action|Dismiss|忽略
+section|Display language|界面语言
+action|Documentation|使用文档
+action|Done|完成
+option|Draft|草稿
+action|Edit|编辑
+section|Editor|编辑器
+option|Enabled|已启用
+option|English|英语
+head|Environment|环境
+chip|Environment: Cloud, Cloud|云端
+chip|Environment: Computer, This computer|本机
+nav|Environments|环境
+action|Expand|展开
+nav|Experimental|实验功能
+section|Experimental features|实验功能
+nav|Extensions|扩展
+section|External links|外部链接
+option|Failed|失败
+nav|Favorites|收藏夹
+nav|Feedback|反馈
+head|File-backed instructions|文件中的指令
+section|Files|文件
+section|Files changed|变更文件
+action|Filter|筛选
+action|Filter by|筛选条件
+option|Folder|文件夹
+nav|Folders|文件夹
+option|Follow system|跟随系统
+section|Font family|字体
+section|Font size|字号
+title|From GitHub|从GitHub选择
+nav|General|常规
+nav|General settings|常规设置
+action|Get started|开始
+section|Git settings|Git设置
+section|GitHub accounts|GitHub账户
+option|Global storage|全局存储
+action|Go back|返回
+nav|Help|帮助
+action|Hide details|隐藏详情
+action|Hide sidebar|隐藏侧栏
+option|High|高
+nav|History|历史记录
+nav|Home|首页
+nav|Hooks|钩子
+option|In progress|进行中
+nav|Inbox|收件箱
+nav|Installed|已安装
+head|Instructions|指令
+nav|Integrations|集成
+option|Interactive|交互
+nav|Issues|议题
+head|Keep awake|保持唤醒
+section|Keyboard|键盘
+nav|Keyboard shortcuts|键盘快捷键
+section|Language|语言
+head|Last month|上月
+head|Last week|上周
+option|Latest used|上次使用
+action|Learn More|了解更多
+action|Learn more|了解更多
+nav|Library|资源库
+option|Light|浅色
+section|Light theme|浅色主题
+option|Local|本地
+section|Local environments|本地环境
+head|Local folders|本地文件夹
+title|Local folders and repositories|本地文件夹与仓库
+section|Logs|日志
+option|Low|低
+nav|MCP Servers|MCP服务
+nav|MCP servers|MCP服务
+action|Manage|管理
+head|Manage sessions|管理会话
+nav|Marketplace|扩展市场
+option|Match system|跟随系统
+option|Medium|中
+option|Merged|已合并
+option|Mode|模式
+chip|Mode: Agent, Ctrl + Shift + M|智能体
+chip|Mode: Interactive, Ctrl + Shift + M|交互模式
+chip|Mode: Plan mode, Ctrl + Shift + M|规划模式
+chip|Mode: Plan, Ctrl + Shift + M|规划模式
+option|Model|模型
+nav|Model providers|模型供应方
+section|Models|模型
+nav|More|更多
+section|More actions|更多操作
+section|Name|名称
+option|Never|从不
+nav|New|新建
+head|New Session|新建会话
+nav|New automation|新建自动化
+option|New branch|新分支
+nav|New chat|新对话
+nav|New issue|新建议题
+nav|New project|新建项目
+nav|New pull request|新建拉取请求
+head|New session|新建会话
+action|New terminal|新建终端
+nav|New workflow|新建工作流
+option|New worktree|新建工作树
+action|Next|下一步
+option|No|否
+body|No automations yet|暂无自动化
+body|No changes|无更改
+option|No folder|未选文件夹
+option|No project|未选项目
+body|No projects|无项目
+body|No projects yet|暂无项目
+body|No pull requests|暂无拉取请求
+body|No repositories|暂无仓库
+body|No repositories found|未找到仓库
+option|No repository|未选仓库
+body|No results found|未找到结果
+body|No sessions|无会话
+body|No sessions yet|暂无会话
+section|Notification sounds|通知声音
+nav|Notifications|通知
+option|Off|关
+head|Older|更早
+option|On|开
+option|Open|开放中
+action|Open folder|打开文件夹
+action|Open in GitHub|在GitHub打开
+action|Open in browser|在浏览器中打开
+action|Open in editor|用编辑器打开
+action|Open in terminal|在终端打开
+action|Open on GitHub|在GitHub打开
+action|Open project|打开项目
+action|Open settings|打开设置
+section|Output|输出
+section|Overview|概览
+action|Pause|暂停
+option|Paused|已暂停
+nav|Permissions|权限
+section|Personal instructions|个人指令
+nav|Personalization|个性化
+action|Pick a model|选择模型
+action|Pin|固定
+nav|Pinned|已固定
+option|Plan|规划
+option|Plan mode|规划模式
+nav|Plugins|插件
+nav|Preferences|偏好设置
+section|Preferred editor|首选编辑器
+nav|Privacy|隐私
+nav|Profile|个人资料
+section|Project name|项目名称
+section|Project settings|项目设置
+head|Projects|项目
+section|Prompt|提示词
+nav|Pull Requests|拉取请求
+nav|Pull requests|拉取请求
+nav|Quick access|快速访问
+section|Quick chat|快速对话
+option|Reasoning effort|推理强度
+nav|Recent|最近
+section|Recent chats|最近对话
+head|Recent folders|最近使用的文件夹
+head|Recent projects|最近项目
+head|Recent repositories|最近仓库
+nav|Recent sessions|近期会话
+head|Recent work|近期工作
+nav|Recents|最近访问
+section|Reduce motion|减少动画
+action|Refresh|刷新
+action|Release notes|版本说明
+option|Remote|远程
+section|Remote environments|远程环境
+head|Remote session history|远程会话记录
+value|Remote session history, 30 days|30天
+value|Remote session history, 7 days|7天
+action|Rename|重命名
+nav|Repositories|仓库
+option|Repository|仓库
+chip|Repository: Chat|对话
+action|Resume|继续
+action|Retry|重试
+section|Review|审查
+action|Review changes|审查更改
+option|Running|运行中
+action|Save|保存
+action|Save changes|保存更改
+section|Schedule|计划
+section|Scheduled|已排期
+section|Screen reader|屏幕阅读器
+nav|Search|搜索
+nav|Security|安全
+action|Select a folder|选择文件夹
+action|Select a repository|选择仓库
+action|Select model|选择模型
+action|Select repository|选择仓库
+nav|Send feedback|提交反馈
+head|Session cleanup|会话清理
+section|Session details|会话详情
+head|Session history|会话记录
+section|Session options|会话选项
+section|Session settings|会话设置
+nav|Sessions|会话
+nav|Settings|设置
+action|Share feedback|反馈意见
+action|Show all|显示全部
+action|Show details|显示详情
+action|Show in Explorer|在资源管理器中显示
+action|Show less|收起
+action|Show more|更多
+action|Show sidebar|显示侧栏
+option|Simple|简单
+nav|Skills|技能
+action|Skip|跳过
+action|Sort|排序
+action|Sort by|排序方式
+section|Sounds|声音
+nav|Speech|语音
+option|Standard|标准
+title|Start a new chat|开始新对话
+title|Start a new session|新建会话
+title|Start a session|开始会话
+action|Start session|开始会话
+section|Startup|启动
+section|Startup behavior|启动方式
+action|Stop|停止
+option|Stopped|已停止
+head|Suggestions|建议
+section|Summary|摘要
+option|Sync with system|与系统同步
+section|System|系统
+option|System default|系统默认
+option|System theme|系统主题
+section|Templates|模板
+section|Terminal|终端
+section|Theme|主题
+nav|Themes|主题
+option|This computer|本机
+head|This month|本月
+head|This week|本周
+head|Today|今天
+section|Tool calls|工具调用
+head|Tool permissions|工具权限
+section|Tools|工具
+action|Try again|再试一次
+action|Unpin|取消固定
+nav|Updates|更新
+nav|Usage|用量
+option|Use system setting|使用系统设置
+option|Verbose|详尽
+head|Verbosity|回复详略
+value|Verbosity, Balanced|均衡
+value|Verbosity, Concise|精简
+value|Verbosity, Detailed|详细
+section|Version|版本
+action|View all|查看全部
+action|View changes|查看更改
+action|View details|查看详情
+action|View diff|查看差异
+action|View logs|查看日志
+action|View on GitHub|前往GitHub
+action|View on GitHub.com|前往GitHub
+nav|Voice dictation|语音听写
+option|Waiting|等待中
+action|What's new|新功能
+section|Window behavior|窗口行为
+nav|Workflows|工作流
+option|Workspace|工作区
+head|Worktree location|工作树位置
+value|Worktree location, Global storage|全局存储
+option|Yes|是
+head|Yesterday|昨天
+section|Zoom level|缩放比例
