@@ -1,26 +1,24 @@
-# 汉幕 HanLayer
+# 汉幕 HanLayer · GitHub Copilot 桌面版中文标签
 
-[English](README.en.md) · [兼容版本](docs/compatibility.md) · [更新记录](CHANGELOG.md) · [安全与隐私](SECURITY.md)
+[English guide](README.en.md) · [版本记录](CHANGELOG.md) · [社区许可 1.0](LICENSE) · [安全与隐私](SECURITY.md)
 
-给 Windows 上的 **GitHub Copilot 桌面版**加一层简体中文标签。汉幕在本机匹配英文控件名，把中文画在原位置。点击仍交给原窗口，随时可以恢复英文。
+汉幕把 “Pull requests” 原位显示为「拉取请求」。在托盘暂停中文，就能核对英文原文。
 
-An independent, offline Simplified Chinese UI overlay for the GitHub Copilot app on Windows. [Read the English guide](README.en.md).
+**先核对兼容性**　目前支持 Windows 11 x64 上 GitHub Copilot 桌面版 1.8.0 的一个已核验构建。只给匹配到的控件加中文标签。
+
+[核对支持的构建](docs/compatibility.md) · [下载 Windows x64 便携版 v1.0.1](https://github.com/382985393-source/hanlayer/releases/tag/v1.0.1)
+
+![汉幕在示例菜单中切换英文原文与简体中文标签](https://raw.githubusercontent.com/382985393-source/hanlayer/41f5151d7c7c71ceb856ace8b16cf78c69f8fc54/docs/demo/hanlayer-zh.gif)
+
+[查看静态图](https://github.com/382985393-source/hanlayer/blob/41f5151d7c7c71ceb856ace8b16cf78c69f8fc54/docs/demo/cover-zh.png) · *图中使用汉幕 v1.0.1 绘制的模拟控件。客户端构建、缩放与主题会影响实际显示。*
+
+汉幕在本机读取控件名称和位置，中文标签不拦截点击。需要 .NET Framework 4.8 或更高的 4.x 版本。汉幕由社区独立开发，与 GitHub 和 Microsoft 无隶属或背书关系。请从官方渠道安装原客户端，不要为适配而降级。
 
 | 英文控件 | 显示为 | 英文控件 | 显示为 |
 | --- | --- | --- | --- |
 | New | 新建 | Pull requests | 拉取请求 |
 | Automations | 自动化 | Customize | 自定义 |
 | Projects | 项目 | No sessions yet | 暂无会话 |
-
-**先看兼容性。** 当前支持 Windows 11 x64、.NET Framework 4.8 或更高的 4.x 版本，以及客户端 **1.8.0 的一个已核验构建**。同版本的其他构建也可能无法匹配。无需修改客户端或降级。此项目由社区独立开发，与 GitHub 和 Microsoft 无隶属或背书关系。原客户端需自行从官方渠道安装。
-
-## 许可与署名
-
-**v1.0.1 · 源码可见**　[社区许可 1.0](LICENSE) · [版权与历史 MIT 声明](NOTICE.md)
-
-个人使用、学习、修改、企业内部自用和免费分享均免费。收费转售、换皮销售、随收费产品打包或提供付费 SaaS 须事先取得书面商业授权。官方增值服务可单独收费。请在本仓库 Issues 索取私下联系方式，勿公开敏感信息。
-
-请在托盘菜单的「关于与许可」或 --about查看署名。修改版须保留原项目名、可见版权署名、许可及声明，说明修改并标注非官方，不得冒用名称或 Logo。既有 MIT 授权与第三方条款不变。
 
 ## 第一次使用
 
@@ -75,3 +73,11 @@ $p.ExitCode
 如果汉幕帮你更快看懂菜单，欢迎点 **Star**。欢迎提交经过测试的[适配建议](docs/compatibility.md)与[词条修正](docs/lexicon.md)。
 
 [社区许可 1.0](LICENSE)适用于本项目原创部分。产品名称仅用于标识兼容对象，相关商标属于各自权利人。
+
+## 许可与署名
+
+**v1.0.1 · 源码可见**　[社区许可 1.0](LICENSE) · [版权与历史 MIT 声明](NOTICE.md)
+
+个人使用、学习、修改、企业内部自用和免费分享均免费。收费转售、换皮销售、随收费产品打包或提供付费 SaaS 须事先取得书面商业授权。官方增值服务可单独收费。请在本仓库 Issues 索取私下联系方式，勿公开敏感信息。
+
+请在托盘菜单的「关于与许可」或 `--about` 查看署名。修改版须保留原项目名、可见版权署名、许可及声明，说明修改并标注非官方，不得冒用名称或 Logo。既有 MIT 授权与第三方条款不变。

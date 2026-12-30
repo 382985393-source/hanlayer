@@ -1,16 +1,18 @@
-# HanLayer · 汉幕
+# HanLayer · Chinese labels for the GitHub Copilot app
 
-[简体中文](README.md) · [Compatibility](docs/compatibility.md) · [Changes](CHANGELOG.md) · [Security](SECURITY.md)
+[简体中文](README.md) · [Changes](CHANGELOG.md) · [Community License 1.0](LICENSE) · [Security](SECURITY.md)
 
-HanLayer displays Simplified Chinese labels over matching menus in the GitHub Copilot app on Windows. It uses Windows UI Automation, a local dictionary and a click-through overlay. You can pause it from the system tray without restarting the client.
+See 拉取请求 in place of “Pull requests”. Pause HanLayer from the system tray to check the English wording.
 
-## License and attribution
+**Check compatibility first.** Supports one verified build of the GitHub Copilot app 1.8.0 on Windows 11 x64. Only matching controls get Simplified Chinese labels.
 
-**v1.0.1 · Source available** · [Community License 1.0](LICENSE) · [Attribution and prior MIT notice](NOTICE.md)
+[Check the supported build](docs/compatibility.md) · [Download the portable Windows x64 build · v1.0.1](https://github.com/382985393-source/hanlayer/releases/tag/v1.0.1)
 
-Personal use, learning, modification, internal business use and free sharing are free of charge. Paid resale, rebranding for sale, bundling with a paid product and paid SaaS require a separate written commercial license. Optional official services may cost extra. Use this repository’s Issues to request a private contact channel. Do not post sensitive information.
+![Sample menus switching between English and Simplified Chinese labels](https://raw.githubusercontent.com/382985393-source/hanlayer/41f5151d7c7c71ceb856ace8b16cf78c69f8fc54/docs/demo/hanlayer-en.gif)
 
-See About & licenses in the tray menu or --about for attribution. Modified versions must retain the original name, visible copyright credit, license and notices, describe changes and be labeled unofficial. Do not impersonate the project or misuse its name or logo. Prior MIT grants and third-party terms remain unchanged.
+[View the still image](https://github.com/382985393-source/hanlayer/blob/41f5151d7c7c71ceb856ace8b16cf78c69f8fc54/docs/demo/cover-en.png) · *These sample controls use the HanLayer v1.0.1 renderer. The appearance in the app depends on the build, scale and theme.*
+
+HanLayer uses Windows UI Automation and a local dictionary. The overlay passes clicks through to the original controls.
 
 ## Before you start
 
@@ -57,3 +59,13 @@ Use `--attach` to start quietly or `--english` to close this overlay in the curr
 Report issues using synthetic examples, the version, display scale and theme. Keep real conversations, private paths and screenshots out of public reports. See [Security](SECURITY.md) and the [translation guide](docs/lexicon.md).
 
 [Community License 1.0](LICENSE) covers the original HanLayer code and translations. Product names identify compatibility. Trademarks belong to their respective owners.
+
+If HanLayer helped you read the menus, you can **Star** the repository to find it again.
+
+## License and attribution
+
+**v1.0.1 · Source available** · [Community License 1.0](LICENSE) · [Attribution and prior MIT notice](NOTICE.md)
+
+Personal use, learning, modification, internal business use and free sharing are free of charge. Paid resale, rebranding for sale, bundling with a paid product and paid SaaS require a separate written commercial license. Optional official services may cost extra. Use this repository’s Issues to request a private contact channel. Do not post sensitive information.
+
+See About & licenses in the tray menu or `--about` for attribution. Modified versions must retain the original name, visible copyright credit, license and notices, describe changes and be labeled unofficial. Do not impersonate the project or misuse its name or logo. Prior MIT grants and third-party terms remain unchanged.
