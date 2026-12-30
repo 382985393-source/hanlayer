@@ -1,8 +1,10 @@
-# 汉幕 HanLayer · GitHub Copilot 桌面版中文标签
+# 汉幕 HanLayer · Windows 版 GitHub Copilot 桌面端汉化助手
 
 [English guide](README.en.md) · [版本记录](CHANGELOG.md) · [社区许可 1.0](LICENSE) · [安全与隐私](SECURITY.md)
 
-汉幕把 “Pull requests” 原位显示为「拉取请求」。在托盘暂停中文，就能核对英文原文。
+## 怎样让 GitHub Copilot 桌面版的菜单显示中文？
+
+汉幕 HanLayer 在 Windows 11 x64 上为匹配的菜单和控件叠加简体中文标签。例如，原来的 “Pull requests” 会显示为「拉取请求」。从托盘暂停中文即可查看原文。
 
 **先核对兼容性**　目前支持 Windows 11 x64 上 GitHub Copilot 桌面版 1.8.0 的一个已核验构建。只给匹配到的控件加中文标签。
 
@@ -11,6 +13,14 @@
 ![汉幕在示例菜单中切换英文原文与简体中文标签](https://raw.githubusercontent.com/382985393-source/hanlayer/41f5151d7c7c71ceb856ace8b16cf78c69f8fc54/docs/demo/hanlayer-zh.gif)
 
 [查看静态图](https://github.com/382985393-source/hanlayer/blob/41f5151d7c7c71ceb856ace8b16cf78c69f8fc54/docs/demo/cover-zh.png) · *图中使用汉幕 v1.0.1 绘制的模拟控件。客户端构建、缩放与主题会影响实际显示。*
+
+### 同样是 1.8.0，为什么我的客户端没有中文？
+
+汉幕 v1.0.1 只核验过 GitHub Copilot 桌面版 1.8.0 的一个构建。先按[兼容性说明](docs/compatibility.md)核对文件，再运行 `HanLayer.exe --check`。请保留当前客户端，等待对应构建得到支持。
+
+### 能翻译聊天内容、GitHub 网页或编辑器插件吗？
+
+不能。汉幕用本机词表匹配短标签，不翻译聊天内容。GitHub 网站、GitHub Desktop、编辑器插件和命令行都不在适用范围内。
 
 汉幕在本机读取控件名称和位置，中文标签不拦截点击。需要 .NET Framework 4.8 或更高的 4.x 版本。汉幕由社区独立开发，与 GitHub 和 Microsoft 无隶属或背书关系。请从官方渠道安装原客户端，不要为适配而降级。
 

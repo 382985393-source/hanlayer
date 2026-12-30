@@ -1,8 +1,10 @@
-# HanLayer · Chinese labels for the GitHub Copilot app
+# HanLayer · Chinese labels for the GitHub Copilot desktop app on Windows
 
 [简体中文](README.md) · [Changes](CHANGELOG.md) · [Community License 1.0](LICENSE) · [Security](SECURITY.md)
 
-See 拉取请求 in place of “Pull requests”. Pause HanLayer from the system tray to check the English wording.
+## How can I display GitHub Copilot desktop menus in Simplified Chinese?
+
+HanLayer overlays Chinese labels on matching menus and controls in the GitHub Copilot desktop app on Windows 11 x64. For example, “Pull requests” appears as “拉取请求”. Pause the overlay in the system tray to see the original wording.
 
 **Check compatibility first.** Supports one verified build of the GitHub Copilot app 1.8.0 on Windows 11 x64. Only matching controls get Simplified Chinese labels.
 
@@ -11,6 +13,14 @@ See 拉取请求 in place of “Pull requests”. Pause HanLayer from the system
 ![Sample menus switching between English and Simplified Chinese labels](https://raw.githubusercontent.com/382985393-source/hanlayer/41f5151d7c7c71ceb856ace8b16cf78c69f8fc54/docs/demo/hanlayer-en.gif)
 
 [View the still image](https://github.com/382985393-source/hanlayer/blob/41f5151d7c7c71ceb856ace8b16cf78c69f8fc54/docs/demo/cover-en.png) · *These sample controls use the HanLayer v1.0.1 renderer. The appearance in the app depends on the build, scale and theme.*
+
+### Why are the labels missing even though I have version 1.8.0?
+
+HanLayer v1.0.1 supports one verified build of GitHub Copilot desktop 1.8.0. Compare the file with the [compatibility notes](docs/compatibility.md) and run `HanLayer.exe --check`. Keep your current client if the build does not match.
+
+### Does HanLayer translate chat messages or editor extensions?
+
+No. HanLayer matches short control labels against a local dictionary. Chat messages, the GitHub website, GitHub Desktop, editor extensions and the command line are outside its scope.
 
 HanLayer uses Windows UI Automation and a local dictionary. The overlay passes clicks through to the original controls.
 
