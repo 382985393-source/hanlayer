@@ -22,6 +22,14 @@ HanLayer v1.0.1 supports one verified build of GitHub Copilot desktop 1.8.0. Com
 
 No. HanLayer matches short control labels against a local dictionary. Chat messages, the GitHub website, GitHub Desktop, editor extensions and the command line are outside its scope.
 
+### Can I switch back to English without changing the Copilot app?
+
+Yes. HanLayer draws a separate overlay. Right-click the tray icon marked 中 and pause Chinese labels to see the English controls. Closing HanLayer leaves the GitHub Copilot desktop app running.
+
+### Does the overlay work offline, and why are some menus still in English?
+
+HanLayer v1.0.1 uses a local dictionary of 394 short labels. Only exact matches get an overlay. Text fields, long prompts and unmatched dynamic text keep their original wording. Pause the overlay if a label appears out of place.
+
 HanLayer uses Windows UI Automation and a local dictionary. The overlay passes clicks through to the original controls.
 
 ## Before you start
